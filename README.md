@@ -9,11 +9,11 @@ you only need to download the .zip for it to work
 
 <table>
   <tr>
-    <td><img src="images/preview_24h_number.png" alt="preview 24h and number display" width="450"></td>
-    <td><img src="images/preview_24h_name.png" alt="preview 24h and name display" width="450"></td>
+    <td><img src="images/preview_24h_number.png" alt="preview 24h and number display" width="500"></td>
+    <td><img src="images/preview_24h_name.png" alt="preview 24h and name display" width="500"></td>
   </tr>
   <tr>
-    <td><img src="images/preview_12h_number.png" alt="preview 12h and number display" width="450"></td>
-    <td><img src="images/preview_12h_name.png" alt="preview 12h and name display" width="450"></td>
+    <td><img src="images/preview_12h_number.png" alt="preview 12h and number display" width="500"></td>
+    <td><img src="images/preview_12h_name.png" alt="preview 12h and name display" width="500"></td>
   </tr>
 </table>
