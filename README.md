@@ -11,4 +11,4 @@ you only need to download the .zip for it to work
 ![preview 24h and number display](images/preview_24h_number) \
 ![preview 24h and name display](images/preview_24h_name) \
 ![preview 12h and number display](images/preview_12h_number) \
-![preview 12h and name display](images/preview_12h_name) \
+![preview 12h and name display](images/preview_12h_name)
